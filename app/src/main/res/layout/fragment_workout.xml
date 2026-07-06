@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvBackWorkout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@color/primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Workout Tracker"
+            android:textColor="@color/text_main"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <RadioGroup
+            android:id="@+id/rgWorkoutGraphMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton
+                android:id="@+id/rbWorkoutDay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Day wise"
+                android:textColor="@color/text_main"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbWorkoutMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Month wise"
+                android:textColor="@color/text_main"
+                android:layout_marginStart="24dp" />
+
+        </RadioGroup>
+
+        <com.github.mikephil.charting.charts.BarChart
+            android:id="@+id/workoutBarChart"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:background="@drawable/dashboard_card_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <RadioGroup
+            android:id="@+id/radioWorkout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/dashboard_card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbWalking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Walking"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rbRunning"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Running"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rbCycling"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cycling"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rbYoga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Yoga"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rbStrength"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strength Training"
+                android:textColor="@color/text_main" />
+
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etWorkoutDuration"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/input_bg"
+            android:hint="Duration in minutes"
+            android:inputType="number"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textColor="@color/text_main"
+            android:textColorHint="@color/text_secondary"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSaveWorkout"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/button_bg"
+            android:backgroundTint="@color/primary"
+            android:text="Save Workout"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

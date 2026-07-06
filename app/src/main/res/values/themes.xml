@@ -1,0 +1,37 @@
+<resources>
+
+    <style name="Base.Theme.FitnessHealthTracker"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+        <item name="colorTertiary">@color/primary</item>
+        <item name="colorOnTertiary">@android:color/white</item>
+
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/app_bg</item>
+        <item name="android:windowBackground">@color/app_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.FitnessHealthTracker"
+        parent="Base.Theme.FitnessHealthTracker" />
+
+    <style name="Widget.App.Button"
+        parent="Widget.Material3.Button">
+
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textColor">@android:color/white</item>
+
+    </style>
+
+</resources>

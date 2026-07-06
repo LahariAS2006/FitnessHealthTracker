@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvBackReminder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@color/primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Water Reminder"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_main"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Water Goal"
+            android:textColor="@color/text_main"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etWaterGoal"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/input_bg"
+            android:hint="Enter water goal in litres"
+            android:inputType="numberDecimal"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textColor="@color/text_main"
+            android:textColorHint="@color/text_secondary"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnSaveWaterGoal"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/button_bg"
+            android:backgroundTint="@color/primary"
+            android:text="Save Water Goal"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reminder Interval"
+            android:textColor="@color/text_main"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/radioReminderInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/dashboard_card_bg"
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rb30Min"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="30 Minutes"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rb1Hour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 Hour"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rb2Hours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 Hours"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/rb3Hours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 Hours"
+                android:textColor="@color/text_main" />
+
+        </RadioGroup>
+
+        <Switch
+            android:id="@+id/switchWaterReminder"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:background="@drawable/dashboard_card_bg"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="Enable Water Reminder"
+            android:textColor="@color/text_main"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
